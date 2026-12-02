@@ -1,0 +1,13 @@
+Supporter_No,E-Mail Address,BuyerName,Seat_Category,GameDay,AmountPaid,Newsletter_Consent
+FAN-1001,erik.lindqvist@example.se,Erik Lindqvist,VIP Hospitality,2026-09-12,2450.00 SEK,Yes
+FAN-1002,anna.svensson@example.se,Anna Svensson,North Stand,12/09/2026,450 kr,1
+FAN-1003,johan.berg@example.se,Johan Berg,Family Section,2026/09/12,320.50,true
+FAN-1004,maja.nilsson@example.se,Maja Nilsson,VIP Hospitality,19-09-2026,2450 SEK,Y
+FAN-1005,invalid-email-format,Oscar Karlsson,South Stand,2026-09-19,400 kr,No
+FAN-1006,sofia.holm@example.se,Sofia Holm,East Lower,2026-09-19,650.00,0
+FAN-1007,lukas.ek@example.se,Lukas Ek,Season Ticket Gold,2026-09-26,-150.00 SEK,Yes
+FAN-1008,astrid.lund@example.se,Astrid Lund,North Stand,26/09/2026,450 kr,false
+FAN-1009,viktor.dahl@example.se,Viktor Dahl,East Upper,2026-09-26,520,yes
+FAN-1010,elin.forsberg@example.se,Elin Forsberg,VIP Hospitality,2026-10-03,2600 SEK,True
+FAN-1011,filip.engstrom@example.se,Filip Engstrom,Family Section,03-10-2026,320 kr,N
+FAN-1012,klara.sjoberg@example.se,Klara Sjoberg,South Stand,2026-10-03,400.00,1
